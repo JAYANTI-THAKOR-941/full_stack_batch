@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table in Html</title>
+    <style>
+        h2{
+            text-align: center;
+        }
+        table{
+            width: 80%;
+            margin: 2% auto;
+        }
+        table,tr,td,th{
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 5px;
+            text-align: center;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        th{
+            background-color: teal;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h2>User Management</h2>
+    <table>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Password</th>
+            <th>Action</th>
+        </tr>
+        <tr>
+            <td>111</td>
+            <td>Jayanti Thakor</td>
+            <td>jyantithakor941@gmail.com</td>
+            <td>123@pipl</td>
+            <td><button onclick="alert('User is deleted.')">Delete</button></td>
+        </tr>
+        <tr>
+            <td>112</td>
+            <td>Sweta Mistry</td>
+            <td>sweta322@gmail.com</td>
+            <td>sweta222!@</td>
+            <td><button>Delete</button></td>
+        </tr>
+        <tr>
+            <td>113</td>
+            <td>Vaishali Kaprupura</td>
+            <td>Vaishali1@gmail.com</td>
+            <td>Vaishu22455</td>
+            <td><button>Delete</button></td>
+        </tr>
+         <tr>
+            <td>114</td>
+            <td>Jigs Panchal</td>
+            <td>jigs323@gmail.com</td>
+            <td>jigs335</td>
+            <td><button>Delete</button></td>
+        </tr>
+         <tr>
+            <td>115</td>
+            <td>Alpesh Thakor</td>
+            <td>alpesh3@gmail.com</td>
+            <td>ak@thakor</td>
+            <td><button>Delete</button></td>
+        </tr>
+    </table>
+</body>
+</html>

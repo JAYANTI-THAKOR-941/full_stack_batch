@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>productTable in HTML</title>
+    <style>
+        table{
+            width: 90%;
+            margin: 4% auto;
+        }
+        table,tr,td,th{
+            border:1px solid black;
+            border-collapse: collapse;
+            padding: 5px;
+            text-align: center;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        button{
+            padding: 10px 24px;
+            border: 0;
+            border-radius: 5px;
+            cursor: pointer;
+            color: white;
+        }
+        .btn1{
+            background-color: green;
+        }
+        .btn2{
+            background-color: red;
+        }
+        
+    </style>
+</head>
+<body>
+    <table>
+        <caption><h2>Product Management</h2></caption>
+
+        <colgroup>
+            <col span="2">
+            <col span="2" style="background-color: lightsalmon;">
+            <!-- <col span="2" style="visibility: collapse;"> -->
+        </colgroup>
+
+        <thead>
+            <!-- <tr>
+                <th colspan="8">Product Table</th>
+            </tr> -->
+            <tr>
+                <th>productId</th>
+                <th>productImage</th>
+                <th style="width: 20%;">productName</th>
+                <th>productDescription</th>
+                <th>productCategory</th>
+                <th>productPrice</th>
+                <th colspan="2">Action</th>
+            </tr>
+        </thead>
+        <tbody>
+
+            <tr>
+                <td>1</td>
+                <td><img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTK6XNr86SnpzRZV3ptkk8JF6GgRNKZPYrcsWP3mo3EhuCdi2wp_nZNf9mvC6SRP_sP_fT390XtLIcgPAsnWoHY_2Dw87SUVMA-RKw43dqGLhyyp0YuNoe73g" width="60px" alt=""></td>
+                <td>Wireless Headphones</td>
+                <td>Noise-cancelling Bluetooth headphones with long battery life</td>
+                <td rowspan="2">Electronics</td>
+                <td>₹2,999</td>
+                <td><button class="btn1">Edit</button></td>
+                <td><button class="btn2">Delete</button></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td><img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQDSPd29jiyVlQo4NZ3szsG7ewXwhaXdPt254-qNHMil0lYGmOzHQYTVkwtw2_WqortLMcqvVJFeIG6nSqV_AOatQYyMM77fY9WWTdzbbHo5V3FN7ev3l3t5w" width="60px" alt=""></td>
+                <td>Smart Watch</td>
+                <td>Fitness tracking smartwatch with heart rate monitor</td>
+                <td>₹2,999</td>
+                <td><button class="btn1">Edit</button></td>
+                <td><button class="btn2">Delete</button></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td><img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQy3I2bwQoClcGgsU6vWBXOwCaisL-REtXkOCNgkKkaAMa8uYsxZnzq1TPXr0deG8Y6A-If1Q5P29QKoxQhAIM0R30Xuv9Ua08DDakbUMCFrmg4fFYd9VZl8g" width="60px" alt=""></td>
+                <td>Men's Casual Shirt</td>
+                <td>Cotton slim-fit casual shirt for daily wear</td>
+                <td>Fashion</td>
+                <td>₹1,999</td>
+                <td><button class="btn1">Edit</button></td>
+                <td><button class="btn2">Delete</button></td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td><img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTK6XNr86SnpzRZV3ptkk8JF6GgRNKZPYrcsWP3mo3EhuCdi2wp_nZNf9mvC6SRP_sP_fT390XtLIcgPAsnWoHY_2Dw87SUVMA-RKw43dqGLhyyp0YuNoe73g" width="60px" alt=""></td>
+                <td>Running Shoes</td>
+                <td>Lightweight running shoes with extra comfort</td>
+                <td rowspan="2">Footwear</td>
+                <td>₹3,499</td>
+                <td><button class="btn1">Edit</button></td>
+                <td><button class="btn2">Delete</button></td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td><img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTK6XNr86SnpzRZV3ptkk8JF6GgRNKZPYrcsWP3mo3EhuCdi2wp_nZNf9mvC6SRP_sP_fT390XtLIcgPAsnWoHY_2Dw87SUVMA-RKw43dqGLhyyp0YuNoe73g" width="60px" alt=""></td>
+                <td>Sneakers</td>
+                <td>Description: Stylish sneakers perfect for casual outfits</td>
+                <td>₹2,999</td>
+                <td><button class="btn1">Edit</button></td>
+                <td><button class="btn2">Delete</button></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
