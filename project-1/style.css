@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.logo h1 span{
+    color:brown ;
+}
+a{
+    text-decoration: none;
+    color: black;
+    margin: 0 20px;
+}
+button{
+    padding: 12px 28px;
+    border: 0;
+    border-radius: 8px;
+    background-color: brown;
+    color: white;
+    cursor: pointer;
+}
+
+.hero{
+    height: 90vh;
+    background: linear-gradient(to right,rgba(133, 16, 16, 0.84),rgba(0, 0, 0, 0)),url('https://t3.ftcdn.net/jpg/05/97/94/02/360_F_597940292_dmaVD664ccNHMDJqi0Wv0SCSexklLyhO.jpg') no-repeat;
+    background-size: cover;
+}
+.hero-content{
+    align-items: center;
+    padding:10% 7.5%;
+    color: white;
+}
+.hero-content p{
+    width: 60%;
+    margin: 14px 0;
+}
+.hero-content li{
+    list-style: none;
+    margin:2px;
+}
+.hero-content button{
+    margin-top: 14px;
+}
